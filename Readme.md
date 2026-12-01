@@ -1,6 +1,6 @@
 # L-SMASH-Works-Auto-Builds
 
-## en
+## English
 This is an unofficial build of the default branch of L-SMASH Works for [VFR-maniac version](https://github.com/VFR-maniac/L-SMASH-Works) and [Mr-Ojii version](https://github.com/Mr-Ojii/L-SMASH-Works).
 
 The L-SMASH library uses the [official version (dev branch)](https://github.com/l-smash/l-smash.git) , [Mr-Ojii version](https://github.com/Mr-Ojii/l-smash.git) and [vimeo version](https://github.com/vimeo/l-smash.git).
@@ -15,9 +15,39 @@ As of 2026-10-25, only builds for the following are supported.
 | VFR-maniac_vimeo         |    ー    |   ✅   |       ー       |      ✅     |
 | VFR-maniac_l-smash-dev   |    ー    |   ✅   |       ー       |      ✅     |
 
+### Recommended Installation
+#### AviSynth
+1. Download the .zip marked as recommended from the Releases page.
+2. Extract the .zip file.
+3. Place `LSMASHSource.dll` from the directory for your architecture (`x86` or `x64`) inside the `AviSynth` folder into AviSynth's default directory.
+4. If `LWLibavVideoSource` etc. works, installation is complete. If it does not work, the zip download may be corrupted; please repeat from step 1.
+
+#### AviUtl
+1. Download the .zip marked as recommended from the Releases page.
+2. Extract the .zip file.
+3. Place `lwcolor.auc, lwdumper.auf, lwinput.aui, lwinput64.aui, lwmuxer.auf` from the `AviUtl` folder into `<folder of aviutl.exe>/plugins`.
+4. Launch AviUtl and confirm that `L-SMASH Works File Reader` is listed under `File` → `SETTINGS` → `Import Plugins Priority`.
+5. If it is listed, installation is complete. If not, the zip download may be corrupted; please repeat from step 1.
+
+#### AviUtl ExEdit2
+1. Download the .zip marked as recommended from the Releases page.
+2. Extract the .zip file.
+3. Place `lwinput.aui2` from the `AviUtl2` folder into `C:\ProgramData\aviutl2\Plugin`  
+  * Make sure the file is `lwinput.aui`**2**.
+4. Launch AviUtl ExEdit2 and confirm that `L-SMASH Works File Reader for AviUtl2` is listed under `Setting` → `Plugin`  
+  * It must be `L-SMASH Works File Reader` **for AviUtl2**. If the `for AviUtl2` suffix is missing, you have installed the regular version by mistake and it may not work correctly.
+5. If it is listed, installation is complete. If not, the zip download may be corrupted; please repeat from step 1.
+6. This is optional, but if you want `L-SMASH Works File Reader for AviUtl2` to read `.mp4` and `.mov` files, raise its priority above `Media Foundation file reader`.
+
+#### VapourSynth
+1. Download the .zip marked as recommended from the Releases page.
+2. Extract the .zip file.
+3. Place `libvslsmashsource.dll` from the directory for your architecture (`x86` or `x64`) inside the `VapourSynth` folder into VapourSynth's default directory.
+4. If `core.lsmas.LWLibavSource` etc. works, installation is complete. If it does not work, the zip download may be corrupted; please repeat from step 1.
+
 Translated by DeepL
 
-## ja
+## 日本語
 [VFR-maniac氏版](https://github.com/VFR-maniac/L-SMASH-Works)と[Mr-Ojii版](https://github.com/Mr-Ojii/L-SMASH-Works)のL-SMASH Worksのdefaultブランチの非公式ビルドです。
 
 L-SMASHのライブラリは[公式版(devブランチ)](https://github.com/l-smash/l-smash.git)と[Mr-Ojii版](https://github.com/Mr-Ojii/l-smash.git)と[vimeo版](https://github.com/vimeo/l-smash.git)を使用しています。
