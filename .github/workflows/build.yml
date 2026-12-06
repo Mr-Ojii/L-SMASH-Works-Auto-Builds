@@ -164,8 +164,8 @@ jobs:
     strategy:
       matrix:
         lsw_config:
-          - { author: VFR-maniac, ffmpeg_version: "4.4", ffmpeg_patch: " (patched)", intel: "mfx" }
-          - { author: Mr-Ojii, ffmpeg_version: "8.1", ffmpeg_patch: "", intel: "vpl"}
+          - { author: VFR-maniac, ffmpeg_version: 4.4, intel: "mfx" }
+          - { author: Mr-Ojii, ffmpeg_version: "8.1", intel: "vpl"}
         l-smash_config:
           - { author: Mr-Ojii, branch: master }
           - { author: vimeo, branch: master }
@@ -272,13 +272,6 @@ jobs:
         cd ${{ github.workspace }}/build
         ${{ github.workspace }}/scripts/clone_pinned.sh ${{ github.workspace }}/sources/sources.lock.json "FFmpeg-${{ matrix.lsw_config.ffmpeg_version }}" FFmpeg
         cd FFmpeg
-
-        # 文字が1文字以上存在すれば実行される
-        if [ "${{ matrix.lsw_config.ffmpeg_patch }}" ]; then
-          # shallow cloneにはパッチ対象のコミットが無いため、親コミットと一緒に取得する
-          git fetch --depth 2 origin 07bcedc232feeb9e30336624f4e9977d47ac43bc
-          git cherry-pick FETCH_HEAD
-        fi
 
         echo "REV_LIST_COUNT=$(git rev-list --count HEAD)" >> $GITHUB_OUTPUT
         echo "REV_SHA=$(git rev-parse HEAD)" >> $GITHUB_OUTPUT
