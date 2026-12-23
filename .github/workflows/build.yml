@@ -787,7 +787,6 @@ jobs:
           cmake
           meson
           nasm
-          yasm
           ninja
           pkgconf
 
